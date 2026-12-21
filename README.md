@@ -111,8 +111,16 @@ The assessment asks for 3–5 genuine Code0-assisted activities. Fill this secti
 
 ## Screenshots / demo
 Add screenshots of the running application here, for example:
-- `docs/dashboard.png`
-- `docs/add-application.png`
+## Screenshots
+
+# Dashboard
+![Dashboard](docs/dashboard.png)
+
+# Add Application
+![Add Application](docs/add-application.png)
+
+# Search and Filter
+![Search and Filter](docs/search-filter.png)
 
 ## Known limitations
 - Authentication and multi-user accounts are not included.
