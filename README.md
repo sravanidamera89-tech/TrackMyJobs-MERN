@@ -101,13 +101,15 @@ Example POST body:
 ## Code0 development notes
 The assessment asks for 3–5 genuine Code0-assisted activities. Fill this section only after performing the activities yourself. Do not claim prompts or outcomes that did not happen.
 
+## Code0 development notes
+
 | Activity | Prompt/task given to Code0 | What I independently checked | Final outcome |
 |---|---|---|---|
-| 1. React UI | [Add your actual prompt] | [Describe your review/test] | [Actual result] |
-| 2. Express API | [Add your actual prompt] | [Check routes and status codes] | [Actual result] |
-| 3. MongoDB schema | [Add your actual prompt] | [Check required fields/enums and persistence] | [Actual result] |
-| 4. Debugging | [Add your actual prompt] | [Reproduce issue and verify fix] | [Actual result] |
-| 5. Refactoring/testing | [Add your actual prompt] | [Run build and workflow checks] | [Actual result] |
+| 1. Project Architecture Analysis | Analysed the complete TrackMyJobs MERN project, including architecture, frontend, backend, APIs, database and data flow. | Started the application using `npm run dev`, opened the localhost link and verified that the application loads. | Understood the overall MERN architecture, CRUD operations, API communication and project limitations. |
+|  2. Frontend Code Review | Reviewed the React frontend, including folder structure, components, state management, form handling, CRUD operations, search, filters and CSS. | Reviewed the frontend in the browser and checked the application interface. Also ran `npm run build --prefix client` successfully. | Understood the React component structure, state management, API integration, form workflows and frontend improvement areas. |
+| 3. Backend Code Review | Reviewed the Express.js backend, including server configuration, routes, controllers, MongoDB connection, Mongoose schema, REST API endpoints and error handling. | Opened `http://localhost:5000/api/health` and verified the successful API response. Reviewed the backend folder structure and API implementation. | Understood the backend startup process, route-to-controller flow, CRUD operations, database connectivity, validation and potential security improvements. |
+| 4. Bug Identification and Code Review | Asked Code0 to analyse the complete MERN project and identify bugs, validation issues, API errors, security concerns, performance problems and possible improvements. | Reviewed the identified source-code locations and compared the findings with the actual frontend and backend implementation. | Identified issues such as missing authentication, incorrect validation error responses, invalid MongoDB ID handling, dashboard statistics affected by filters, repeated search requests and missing loading states. Documented possible solutions and priorities. |
+| 5. Testing and Validation Review | Asked Code0 to review the project’s testing infrastructure, API endpoints, CRUD workflows, validation, error handling and possible edge cases, and prepare a manual testing plan. | Independently ran `npm run build --prefix client` successfully, started the application using `npm run dev` and verified that the API health endpoint works. | Identified the required manual test cases, confirmed that no automated testing framework or test files are currently available, and documented areas that need further testing. |
 
 ## Screenshots / demo
 Add screenshots of the running application here, for example:
